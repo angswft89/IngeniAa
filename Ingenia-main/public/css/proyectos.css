@@ -1,0 +1,253 @@
+    :root {
+      --cafe-noir: #4C3D19;
+      --kombu-green: #354024;
+      --moss-green: #889063;
+      --tan: #CFBB99;
+      --bone: #E5D7C4;
+    }
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, var(--bone) 70%, var(--tan) 100%);
+      color: var(--kombu-green);
+      min-height: 100vh;
+    }
+    header {
+      background: var(--cafe-noir);
+      color: var(--bone);
+      padding: 20px 0 20px 0;
+      font-size: 2em;
+      font-weight: 700;
+      letter-spacing: 1.3px;
+      position: relative;
+      text-align: left;
+      padding-left: 36px;
+      min-height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      z-index: 2;
+    }
+    .logo-header {
+      position: absolute;
+      right: 30px;
+      top: 12px;
+      height: 90px;
+      width: auto;
+      border-radius: 11px;
+      background: var(--bone);
+      box-shadow: 0 2px 8px rgba(76,61,25,0.08);
+      border: 2px solid var(--tan);
+      object-fit: contain;
+    }
+    .container {
+      max-width: 620px;
+      margin: 36px auto 0 auto;
+      background: var(--bone);
+      border-radius: 17px;
+      box-shadow: 0 4px 18px rgba(76,61,25,0.08);
+      padding: 32px 24px 64px 24px;
+      min-height: 400px;
+      position: relative;
+      border: 2.5px solid var(--moss-green);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 28px;
+      color: var(--kombu-green);
+      font-size: 2.1em;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-shadow: 0 2px 10px #e5d7c466;
+    }
+    #menu-proyectos {
+      min-height: 180px;
+    }
+    .proyecto {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--tan);
+      margin-bottom: 14px;
+      padding: 18px 16px;
+      border-radius: 9px;
+      box-shadow: 0 2px 10px rgba(136,144,99,0.09);
+      border: 2px solid var(--moss-green);
+      transition: box-shadow 0.2s;
+    }
+    .proyecto-info {
+      flex: 1;
+    }
+    .proyecto-nombre {
+      font-weight: 700;
+      font-size: 1.13em;
+      margin-bottom: 3px;
+      color: var(--kombu-green);
+      letter-spacing: 0.3px;
+    }
+    .proyecto-desc {
+      font-size: 0.98em;
+      color: var(--cafe-noir);
+      font-weight: 500;
+    }
+    .proyecto-acciones {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-left: 20px;
+    }
+    .btn, .btn-editar, .btn-eliminar, .btn-agregar {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: var(--moss-green);
+      color: var(--bone);
+      border: 1.7px solid var(--kombu-green);
+      border-radius: 6px;
+      padding: 9px 18px;
+      font-size: 1em;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background 0.18s, color 0.18s, border 0.18s;
+      outline: none;
+      letter-spacing: 0.4px;
+      box-shadow: 0 2px 7px rgba(136,144,99,0.09);
+    }
+    .btn-editar, .btn-eliminar {
+      padding: 7px 16px;
+      font-size: 0.97em;
+    }
+    .btn-eliminar {
+      background: var(--cafe-noir);
+      color: var(--tan);
+      border-color: var(--cafe-noir);
+    }
+    .btn-editar {
+      background: var(--tan);
+      color: var(--kombu-green);
+      border-color: var(--moss-green);
+    }
+    .btn:active, .btn-editar:active, .btn-eliminar:active, .btn-agregar:active {
+      background: var(--kombu-green);
+      color: var(--bone);
+      border: 1.5px solid var(--moss-green);
+    }
+    .btn-agregar {
+      position: fixed;
+      bottom: 36px;
+      right: 36px;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      font-size: 2.1em;
+      font-weight: bold;
+      box-shadow: 0 2px 12px rgba(53,64,36,0.14);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--moss-green);
+      border: 2.5px solid var(--kombu-green);
+      color: var(--bone);
+      transition: background 0.2s, color 0.2s, border 0.2s;
+    }
+    .btn-agregar:active {
+      background: var(--kombu-green);
+      color: var(--tan);
+      border: 2.5px solid var(--moss-green);
+    }
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 3000;
+      left: 0; top: 0;
+      width: 100vw; height: 100vh;
+      background: rgba(76,61,25,0.16);
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-content {
+      background: var(--bone);
+      padding: 28px 32px 24px 32px;
+      border-radius: 16px;
+      max-width: 420px;
+      width: 95vw;
+      position: relative;
+      box-shadow: 0 8px 32px rgba(76,61,25,0.15);
+      border: 2px solid var(--moss-green);
+      animation: modalFade 0.23s;
+    }
+    @keyframes modalFade {
+      from { transform: translateY(24px) scale(0.95); opacity: 0; }
+      to   { transform: translateY(0) scale(1); opacity: 1; }
+    }
+    .close {
+      position: absolute;
+      right: 18px;
+      top: 18px;
+      font-size: 1.4em;
+      cursor: pointer;
+      color: var(--cafe-noir);
+      font-weight: bold;
+      opacity: 0.7;
+      transition: color 0.2s;
+    }
+    .close:hover {
+      color: var(--moss-green);
+      opacity: 1;
+    }
+    label {
+      display: block;
+      margin-top: 16px;
+      margin-bottom: 5px;
+      color: var(--kombu-green);
+      font-weight: 600;
+    }
+    input[type="text"], textarea {
+      width: 100%;
+      padding: 10px 11px;
+      margin-bottom: 6px;
+      border: 1.8px solid var(--tan);
+      border-radius: 6px;
+      font-size: 1em;
+      resize: none;
+      font-family: 'Poppins', Arial, sans-serif;
+      background: #fff;
+      box-sizing: border-box;
+      transition: border 0.2s;
+    }
+    input[type="text"]:focus, textarea:focus {
+      border-color: var(--moss-green);
+      outline: none;
+    }
+    textarea {
+      min-height: 56px;
+      max-height: 120px;
+    }
+    @media (max-width: 700px) {
+      .container {
+        padding: 14px 3vw 90px 3vw;
+      }
+      .modal-content {
+        padding: 16px 4vw 12px 4vw;
+      }
+      .btn-agregar {
+        bottom: 16px;
+        right: 16px;
+      }
+    }
+    /* Hover para todos los botones */
+.btn:hover {
+    background: var(--cafe-noir);
+    color: var(--bone);
+    border-color: var(--cafe-noir);
+}
+
+/* Opcional: hover para el botón agregar si quieres que también cambie */
+.btn-agregar:hover {
+    background: var(--cafe-noir);
+    color: var(--bone);
+    border-color: var(--cafe-noir);
+}

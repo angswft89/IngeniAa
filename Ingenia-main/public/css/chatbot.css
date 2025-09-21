@@ -1,0 +1,104 @@
+/* Definición de colores principales */
+:root {
+  --cafe-noir: #4C3D19;
+  --kombu-green: #354024;
+  --moss-green: #889063;
+  --tan: #CFBB99;
+  --bone: #E5D7C4;
+}
+
+/* Estilos generales del body */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, var(--bone) 70%, var(--tan) 100%);
+  color: var(--kombu-green);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Estilos del header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--cafe-noir);
+  color: var(--bone);
+  padding: 15px 20px; /* Reducimos el padding */
+  font-size: 1.0em; /* Reducimos el tamaño del texto */
+  font-weight: 600; /* Font-weight moderado */
+  letter-spacing: 1px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.2em; /* Ajustamos el tamaño del h1 */
+}
+
+header .btn-inicio {
+  background-color: var(--moss-green);
+  color: var(--bone);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+  margin: 0 5px;
+}
+
+header .btn-inicio:hover {
+  background-color: var(--cafe-noir);
+  color: var(--tan);
+}
+
+/* Estilos del iframe */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+iframe {
+  width: 100%;
+  max-width: 800px;
+  height: 600px;
+  border: 2px solid var(--kombu-green);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(76, 61, 25, 0.1);
+}
+
+/* Diseño responsivo para móviles y tabletas */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.4em;
+  }
+
+  header h1 {
+    margin-bottom: 10px;
+    font-size: 1.5em; /* Ajustamos el tamaño en pantallas pequeñas */
+  }
+
+  header .btn-inicio {
+    margin-top: 10px;
+    font-size: 0.9em; /* Reducimos un poco el tamaño del botón */
+  }
+
+  iframe {
+    height: 450px;
+  }
+}
+
+@media (max-width: 480px) {
+  iframe {
+    width: 90%;
+    height: 350px;
+  }
+}

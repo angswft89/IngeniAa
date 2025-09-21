@@ -1,0 +1,99 @@
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background:  #E5D7C4;
+            color: #333;
+        }
+        header {
+            background:#4C3D19;;
+            color: white;
+            padding: 1em;
+            text-align: center;
+            position: relative;
+        }
+        .btn-regresar {
+            position: absolute;
+            left: 1em;
+            top: 50%;
+            transform: translateY(-50%);
+            background: white;
+            color: #8f8e43;
+            padding: 0.5em 1em;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9em;
+            text-decoration: none;
+        }
+        .btn-regresar:hover {
+            background: #f0f0f0;
+        }
+        .container {
+            max-width: 900px;
+            margin: 2em auto;
+            padding: 0 1em;
+        }
+        form {
+            background: white;
+            padding: 2em;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .section {
+            margin-bottom: 2em;
+        }
+        h2 {
+            border-bottom: 2px solid #8f8e43;
+            padding-bottom: 0.2em;
+            color: #8f8e43;
+        }
+        label {
+            display: block;
+            margin-top: 1em;
+            font-weight: bold;
+        }
+        input, select {
+            width: 100%;
+            padding: 0.5em;
+            margin-top: 0.3em;
+            box-sizing: border-box;
+        }
+        button {
+            background: #8f8e43;
+            color: white;
+            padding: 0.8em 1.5em;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-top: 1em;
+        }
+        button:hover {
+            background: #b9b639;
+        }
+        #resultado {
+            margin-top: 2em;
+            background: white;
+            padding: 1.5em;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            display: none;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1em;
+        }
+        th, td {
+            padding: 0.6em;
+            text-align: left;
+            border-bottom: 1px solid #ccc;
+        }
+        th {
+            background: #e9ecef;
+        }
+        @media(max-width: 600px) {
+            form {
+                padding: 1em;
+            }
+        }

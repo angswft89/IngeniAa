@@ -1,0 +1,131 @@
+:root {
+  --cafe-noir: #4C3D19;
+  --kombu-green: #354024;
+  --moss-green: #889063;
+  --tan: #CFBB99;
+  --bone: #E5D7C4;
+}
+
+/* ======= ESTILO GENERAL ======= */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, var(--bone) 70%, var(--tan) 100%);
+  color: var(--kombu-green);
+}
+
+/* ======= HEADER ======= */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--cafe-noir);
+  color: var(--bone);
+  padding: 15px 20px; /* Reducimos el padding */
+  font-size: 1.0em; /* Reducimos el tamaño del texto */
+  font-weight: 600; /* Font-weight moderado */
+  letter-spacing: 1px;
+}
+
+.header-izquierda {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-header {
+  height: 40px;
+}
+
+.titulo-seccion {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Botón de Inicio */
+.btn-inicio {
+  background-color: var(--moss-green);
+  color: var(--bone);
+  padding: 8px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-inicio:hover {
+  background-color: var(--cafe-noir);
+  color: var(--tan);
+}
+
+/* ======= ACCIONES SUPERIORES ======= */
+.acciones-superiores {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+#buscador {
+  padding: 8px 12px;
+  border: 1px solid var(--kombu-green);
+  border-radius: 8px;
+  width: 250px;
+}
+
+.botones-acciones button {
+  background-color: var(--moss-green);
+  color: var(--bone);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+  margin: 0 5px;
+}
+
+.botones-acciones button:hover {
+  background-color: var(--cafe-noir);
+  color: var(--tan);
+}
+
+/* ======= TABLA ======= */
+.tabla {
+  width: 90%;
+  margin: 0 auto 30px;
+  border-collapse: collapse;
+  background: var(--bone);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(76,61,25,0.1);
+}
+
+.tabla th, .tabla td {
+  padding: 12px 15px;
+  border-bottom: 1px solid var(--kombu-green);
+  text-align: left;
+}
+
+.tabla th {
+  background: var(--moss-green);
+  color: var(--bone);
+  font-weight: bold;
+}
+
+.tabla tr:hover {
+  background-color: var(--tan);
+}
+
+.tabla td[contenteditable="true"] {
+  background-color: #fdfdf0; /* opcional, sutil editable */
+  outline: none;
+}
+
+/* ======= RESPONSIVE ======= */
+@media (max-width: 700px) {
+  .header { padding: 20px 10px; font-size: 1.2em; }
+  .botones-acciones button { margin-bottom: 5px; width: 100%; }
+}

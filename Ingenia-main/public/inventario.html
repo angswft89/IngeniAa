@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Inventario</title>
+  <link rel="stylesheet" href="CSS/inventario.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="header-izquierda">
+      <div class="titulo-seccion">Inventario</div> 
+    </div>
+    <a href="menu.html" class="btn-inicio">Inicio</a>
+  </header>
+
+  <main>
+    <div class="acciones-superiores">
+      <input type="text" id="buscador" placeholder="Buscar herramienta..." onkeyup="buscarElemento()" />
+      <div class="botones-acciones">
+        <button onclick="agregarFila()">+ Agregar fila</button>
+        <button onclick="eliminarFila()">− Eliminar fila</button>
+
+      </div>
+    </div>
+
+    <table class="tabla" id="tabla-inventario">
+      <thead>
+        <tr>
+          <th>Herramienta / Equipo</th>
+          <th>Cantidad</th>
+          <th>Estado</th>
+          <th>Observaciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td contenteditable="true"></td>
+          <td contenteditable="true"></td>
+          <td contenteditable="true"></td>
+          <td contenteditable="true"></td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <script src="js/inventario.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+/* Fondo y fuente */
+body.login-bg {
+  background: linear-gradient(135deg, #e5d7c4 70%, #cfbb99 100%);
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Contenedor principal */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px; /* Más espacio entre logo y formulario */
+  width: 100%;
+  max-width: 1200px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Logo */
+.logo img {
+  max-width: 300px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Formulario */
+.login-card {
+  background: rgba(229, 215, 196, 0.92);
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(76, 61, 25, 0.15);
+  width: 100%;
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  font-size: 1.1em;
+}
+
+/* Etiquetas e inputs */
+.login-card label {
+  font-weight: 600;
+  color: #354024;
+}
+
+.login-card input {
+  padding: 14px 18px;
+  font-size: 1em;
+  border: 1.5px solid #354024;
+  border-radius: 10px;
+  background-color: #fff;
+  color: #4c3d19;
+  box-shadow: 0 1px 6px rgba(76, 61, 25, 0.08);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-card input:focus {
+  outline: none;
+  border-color: #889063;
+  box-shadow: 0 0 8px rgba(53, 64, 36, 0.2);
+}
+
+/* Botón */
+.login-card button {
+  padding: 14px 0;
+  background-color: #889063;
+  color: #e5d7c4;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 3px 10px rgba(136, 144, 99, 0.15);
+  width: 100%;
+}
+
+.login-card button:hover {
+  background-color: #4c3d19;
+  color: #cfbb99;
+}
+
+/* Título */
+.login-card h2 {
+  font-size: 2em;
+  color: #354024;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Media query */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    gap: 40px;
+    padding: 15px;
+  }
+
+  .logo img {
+    max-width: 220px;
+  }
+
+  .login-card {
+    max-width: 95%;
+    padding: 30px 25px;
+  }
+}

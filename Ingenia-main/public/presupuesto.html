@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Presupuesto - Construcción El Salvador</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/presupuesto.css">
+</head>
+
+<body>
+<header>
+    <a href="menu.html" class="btn-regresar">⟵ Inicio</a>
+    <h1>Calculadora de Presupuesto de Construcción en El Salvador</h1>
+    <p>Obra de una sola planta | Estimación experta 2025</p>
+</header>
+
+<div class="container">
+    <form id="formPresupuesto">
+        <!-- SECCIÓN 1 -->
+        <div class="section">
+            <h2>1. Información General del Proyecto</h2>
+            <label>Departamento
+                <select name="departamento" required>
+                    <option value="">Seleccione...</option>
+                    <option>Ahuachapán</option><option>Cabañas</option><option>Chalatenango</option>
+                    <option>Cuscatlán</option><option>La Libertad</option><option>La Paz</option>
+                    <option>La Unión</option><option>Morazán</option><option>San Miguel</option>
+                    <option>San Salvador</option><option>San Vicente</option><option>Santa Ana</option>
+                    <option>Sonsonate</option><option>Usulután</option>
+                </select>
+            </label>
+            <label>Área de construcción (m²)
+                <input type="number" name="area" min="20" required>
+            </label>
+            <label>Número de habitaciones
+                <input type="number" name="habitaciones" min="1" required>
+            </label>
+            <label>Número de baños
+                <input type="number" name="banos" min="1" required>
+            </label>
+            <label>Estilo de construcción
+                <select name="estilo" required>
+                    <option value="economico">Económico</option>
+                    <option value="estandar" selected>Estándar</option>
+                    <option value="premium">Premium</option>
+                </select>
+            </label>
+        </div>
+
+        <!-- SECCIÓN 2 -->
+        <div class="section">
+            <h2>2. Características del Terreno</h2>
+            <label>Tipo de terreno
+                <select name="terreno" required>
+                    <option value="plano" selected>Plano</option>
+                    <option value="ligera_pendiente">Ligera pendiente</option>
+                    <option value="pendiente_significativa">Pendiente significativa</option>
+                    <option value="rocoso">Rocoso</option>
+                </select>
+            </label>
+            <label>Tipo de suelo
+                <select name="suelo" required>
+                    <option value="arcilloso" selected>Arcilloso</option>
+                    <option value="arenoso">Arenoso</option>
+                    <option value="rocoso">Rocoso</option>
+                    <option value="mixto">Mixto</option>
+                </select>
+            </label>
+            <label>¿Requiere topografía?
+                <select name="topografia" required>
+                    <option value="no" selected>No</option>
+                    <option value="si">Sí</option>
+                </select>
+            </label>
+            <label>Acceso al terreno
+                <select name="acceso" required>
+                    <option value="excelente" selected>Excelente</option>
+                    <option value="bueno">Bueno</option>
+                    <option value="regular">Regular</option>
+                    <option value="dificil">Difícil</option>
+                </select>
+            </label>
+        </div>
+
+        <!-- SECCIÓN 3 -->
+        <div class="section">
+            <h2>3. Acabados y Materiales</h2>
+            <label>Estructura
+                <select name="estructura">
+                    <option value="hormigon_conven">Hormigón convencional</option>
+                    <option value="hormigon_ref">Hormigón reforzado</option>
+                </select>
+            </label>
+            <label>Paredes exteriores
+                <select name="paredes_ext">
+                    <option value="block">Block de concreto</option>
+                    <option value="adobe">Adobe</option>
+                </select>
+            </label>
+            <label>Paredes interiores
+                <select name="paredes_int">
+                    <option value="block">Block de concreto</option>
+                    <option value="drywall">Drywall</option>
+                    <option value="enlucido">Enlucido</option>
+                </select>
+            </label>
+            <label>Techo
+                <select name="techo">
+                    <option value="barro">Teja de barro</option>
+                    <option value="lamina">Lámina metálica</option>
+                    <option value="concreto">Teja de concreto</option>
+                </select>
+            </label>
+            <label>Pisos
+                <select name="pisos">
+                    <option value="economica">Cerámica económica</option>
+                    <option value="estandar">Cerámica estándar</option>
+                    <option value="porcelanato">Porcelanato</option>
+                </select>
+            </label>
+            <label>Ventanas
+                <select name="ventanas">
+                    <option value="aluminio_econ">Aluminio económico</option>
+                    <option value="aluminio_est">Aluminio estándar</option>
+                    <option value="pvc">PVC</option>
+                </select>
+            </label>
+            <label>Puertas
+                <select name="puertas">
+                    <option value="madera_econ">Madera económica</option>
+                    <option value="madera_est">Madera estándar</option>
+                    <option value="metalicas">Metálicas</option>
+                </select>
+            </label>
+            <label>Baños (enseres)
+                <select name="banos_calidad">
+                    <option value="economicos">Económicos</option>
+                    <option value="estandar">Estándar</option>
+                    <option value="premium">Premium</option>
+                </select>
+            </label>
+            <label>Cocina (gabinetes)
+                <select name="cocina_calidad">
+                    <option value="economicos">Económicos</option>
+                    <option value="estandar">Estándar</option>
+                    <option value="premium">Premium</option>
+                </select>
+            </label>
+        </div>
+
+        <!-- SECCIÓN 4 -->
+        <div class="section">
+            <h2>4. Servicios y Sistemas</h2>
+            <label><input type="checkbox" name="servicios" value="electricidad"> Electricidad</label>
+            <label><input type="checkbox" name="servicios" value="agua"> Agua potable</label>
+            <label><input type="checkbox" name="servicios" value="alcantarillado"> Alcantarillado</label>
+            <label><input type="checkbox" name="servicios" value="internet"> Internet / Cable</label>
+            <label><input type="checkbox" name="servicios" value="aire"> Aire acondicionado</label>
+            <label><input type="checkbox" name="servicios" value="seguridad"> Sistema de seguridad</label>
+        </div>
+
+        <!-- SECCIÓN 5 -->
+        <div class="section">
+            <h2>5. Costos Adicionales y Detalles Finales</h2>
+            <label><input type="checkbox" name="extras" value="permisos"> Permisos y licencias</label>
+            <label><input type="checkbox" name="extras" value="residuos"> Gestión de residuos</label>
+            <label><input type="checkbox" name="extras" value="seguro"> Seguro de construcción</label>
+            <label>Margen de contingencia (%)
+                <input type="number" name="contingencia" value="5" min="0" max="20">
+            </label>
+        </div>
+
+        <button type="submit">Calcular Presupuesto</button>
+    </form>
+
+    <!-- RESULTADO -->
+    <div id="resultado">
+        <h2>Resumen del Presupuesto</h2>
+        <table>
+            <thead>
+                <tr><th>Concepto</th><th>Costo (USD)</th></tr>
+            </thead>
+            <tbody id="tablaResultados"></tbody>
+            <tfoot>
+                <tr><th>Total Estimado</th><th id="totalFinal">$0.00</th></tr>
+            </tfoot>
+        </table>
+    </div>
+</div>
+
+<script>
+const form = document.getElementById('formPresupuesto');
+const resultado = document.getElementById('resultado');
+const tablaResultados = document.getElementById('tablaResultados');
+const totalFinal = document.getElementById('totalFinal');
+
+// Precios base actualizados a 2025 (USD/m²)
+const preciosBase = {
+    economico: 550,
+    estandar: 680,
+    premium: 850
+};
+
+// Factores de ajuste
+const factores = {
+    terreno: {
+        plano: 1.0,
+        ligera_pendiente: 1.05,
+        pendiente_significativa: 1.15,
+        rocoso: 1.2
+    },
+    acceso: {
+        excelente: 1.0,
+        bueno: 1.02,
+        regular: 1.05,
+        dificil: 1.1
+    },
+    topografia: {
+        no: 1.0,
+        si: 1.03
+    }
+};
+
+form.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    const fd = new FormData(form);
+    const data = Object.fromEntries(fd.entries());
+
+    // Convertir checkboxes a arrays
+    data.servicios = fd.getAll('servicios');
+    data.extras = fd.getAll('extras');
+
+    const area = parseFloat(data.area);
+    const estilo = data.estilo;
+    const terreno = data.terreno;
+    const acceso = data.acceso;
+    const topografia = data.topografia;
+    const contingencia = parseFloat(data.contingencia) || 0;
+
+    // Cálculo base
+    let costoBase = area * preciosBase[estilo];
+
+    // Aplicar factores
+    costoBase *= factores.terreno[terreno];
+    costoBase *= factores.acceso[acceso];
+    costoBase *= factores.topografia[topografia];
+
+    // Costos adicionales
+    const costos = {
+        'Construcción base': costoBase,
+        'Servicios básicos': data.servicios.length * area * 25,
+        'Permisos y licencias': data.extras.includes('permisos') ? 500 : 0,
+        'Gestión de residuos': data.extras.includes('residuos') ? area * 5 : 0,
+        'Seguro de construcción': data.extras.includes('seguro') ? costoBase * 0.015 : 0,
+        'Topografía': topografia === 'si' ? 300 : 0
+    };
+
+    const subtotal = Object.values(costos).reduce((a, b) => a + b, 0);
+    const total = subtotal * (1 + contingencia / 100);
+
+    // Mostrar en tabla
+    tablaResultados.innerHTML = '';
+    for (let [concepto, valor] of Object.entries(costos)) {
+        if (valor === 0) continue;
+        const tr = document.createElement('tr');
+        tr.innerHTML = `<td>${concepto}</td><td>$${valor.toLocaleString('en-US', {minimumFractionDigits: 2})}</td>`;
+        tablaResultados.appendChild(tr);
+    }
+    tablaResultados.innerHTML += `<tr><td>Contingencia (${contingencia}%)</td><td>$${(subtotal * contingencia / 100).toLocaleString('en-US', {minimumFractionDigits: 2})}</td></tr>`;
+
+    totalFinal.textContent = `$${total.toLocaleString('en-US', {minimumFractionDigits: 2})}`;
+    resultado.style.display = 'block';
+});
+</script>
+
+</body>
+</html>
